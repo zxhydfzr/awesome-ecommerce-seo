@@ -35,6 +35,7 @@ Every link is checked. Tools marked **`free`** have a usable free tier or are fu
 - [Sitebulb](https://sitebulb.com/) - Website auditor with prioritized hints and crawl visualizations.
 - [python-seo-analyzer](https://github.com/sethblack/python-seo-analyzer) - `free` Open-source Python crawler that flags common technical SEO issues.
 - [SEOnaut](https://github.com/StJudeWasHere/seonaut) - `free` Open-source, self-hostable technical SEO auditing tool.
+- [ShopKlar](https://feedklar.com/) - `free` Scans the public pages of a Shopify or PrestaShop store, with no install or admin access, and runs 9 Google Merchant Center checks (legal notice, withdrawal, JSON-LD product data, VAT-inclusive price, Omnibus) with page URL and excerpt for each.
 
 ## Structured Data & Rich Results
 

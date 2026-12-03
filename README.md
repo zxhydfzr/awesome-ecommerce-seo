@@ -67,6 +67,7 @@ The signals that win product rich results in Google — and increasingly, citati
 - [PageSpeed Insights](https://pagespeed.web.dev/) - `free` Lab + field Core Web Vitals with concrete fixes.
 - [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/) - `free` Open-source auditing for performance, SEO, and accessibility.
 - [web.dev](https://web.dev/) - `free` Google's guidance on Core Web Vitals and the modern web.
+- [Redirect Desk: Map Comparison](https://kit.chcbz.net/redirect-desk/compare.html) - `free` Compares two Shopify redirect CSVs locally to identify removed paths, changed destinations, and conflicting targets before import.
 - [GTmetrix](https://gtmetrix.com/) - Page-speed analysis and scheduled monitoring.
 - [WebPageTest](https://www.webpagetest.org/) - Deep waterfall performance testing from real locations.
 

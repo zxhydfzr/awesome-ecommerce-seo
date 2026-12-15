@@ -43,6 +43,7 @@ The signals that win product rich results in Google — and increasingly, citati
 - [Google Rich Results Test](https://search.google.com/test/rich-results) - `free` Checks which rich results your structured data is eligible for.
 - [Schema Markup Validator](https://validator.schema.org/) - `free` Validates Schema.org JSON-LD / microdata syntax.
 - [Schema.org](https://schema.org/) - `free` The vocabulary reference for `Product`, `Offer`, `Review`, `BreadcrumbList`, and more.
+- [Akii Schema Markup Generator](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/v3.0.4/skills/schema-markup/SKILL.md) - `free` Claude Code skill that generates and checks Schema.org JSON-LD for product pages, including Product, Offer, and BreadcrumbList markup.
 
 ## Keyword & Market Research
 
